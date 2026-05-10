@@ -1,0 +1,121 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ccff33, #004b23);
+  padding: 10px;
+}
+
+.todo-app {
+  width: 100%;
+  max-width: 540px;
+  background-color: #008000;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.todo-app h2 {
+  color: #70e000;
+  text-decoration-line: underline;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.todo-app h2 img {
+  height: 30px;
+  width: 30px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+  background-color: #007200;
+}
+
+#input-box {
+  color: #ccff33;
+  flex: 1;
+  border: none;
+  outline: none;
+  background-color: #007200;
+  padding: 10px;
+  font-weight: 14px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+button {
+  border-radius: 30px;
+  border: transparent;
+  padding: 16px 50px;
+  background-color: #38b000;
+  cursor: pointer;
+}
+
+#list-container li {
+  color: #ccff33;
+  list-style: none;
+  font-size: 17px;
+  padding: 12px 8px 12px 50px;
+  cursor: pointer;
+  position: relative;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url(./images/unchecked.png);
+  background-size: cover;
+  background-position: center;
+  top: 12px;
+  left: 8px;
+}
+
+ul li.checked {
+  text-decoration: line-through;
+  position: relative;
+}
+
+ul li.checked::before {
+  content: "";
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url(./images/checked.png);
+  background-size: cover;
+}
+
+ul li span {
+  position: absolute;
+  right: 0;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  font-size: 28px;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+
+}
+
+ul li span:hover {
+  background-color: #95f70a;
+  font-size: 25px;
+
+}
